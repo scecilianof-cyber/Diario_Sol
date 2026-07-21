@@ -6,3 +6,7 @@ sede usando listas, diccionarios, funciones, ciclos y condicionales.
 
 from sedes import sedes
 
+print ("la variable sedes es tipo: ", type(sedes)).__name__)
+primer_emprendimiento = sedes[0]
+print ("primer emprendimiento:", primer_emprendimiento)
+print("el tipo de primer emprendimiento es: ", type(primer_emprendimiento).__name__)
